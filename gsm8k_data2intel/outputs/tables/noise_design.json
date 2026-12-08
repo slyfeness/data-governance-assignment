@@ -1,0 +1,44 @@
+{
+  "r_max_initial": 0.17204615159924055,
+  "r_max_final": 0.2408354023659997,
+  "target_ratios": [
+    0.1,
+    0.3,
+    0.5
+  ],
+  "retained_ratios": [
+    0.1,
+    0.2
+  ],
+  "skipped_ratios": [
+    0.3,
+    0.5
+  ],
+  "replacement_ratio": 0.2,
+  "supplement_required": true,
+  "supplement_questions": 5669,
+  "quality_eligible_questions": 6847,
+  "mixed_questions_initial": 1178,
+  "mixed_questions": 1649,
+  "d3_natural_error_rate": 0.06955399397676754,
+  "points": [
+    {
+      "config": "D2",
+      "nominal_ratio": 0.0,
+      "actual_ratio": 0.0,
+      "replaced_questions": 0
+    },
+    {
+      "config": "N_0.1",
+      "nominal_ratio": 0.1,
+      "actual_ratio": 0.10004381480940558,
+      "replaced_questions": 685
+    },
+    {
+      "config": "N_0.2",
+      "nominal_ratio": 0.2,
+      "actual_ratio": 0.1999415802541259,
+      "replaced_questions": 1369
+    }
+  ]
+}

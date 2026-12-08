@@ -1,0 +1,26 @@
+{
+  "devices": [
+    {
+      "label": "NVIDIA A800-SXM4-80GB",
+      "memory_bytes": 85094825984
+    },
+    {
+      "label": "NVIDIA A800-SXM4-80GB",
+      "memory_bytes": 85094825984
+    },
+    {
+      "label": "NVIDIA A800-SXM4-80GB",
+      "memory_bytes": 85094825984
+    },
+    {
+      "label": "NVIDIA A800-SXM4-80GB",
+      "memory_bytes": 85094825984
+    }
+  ],
+  "job": "207439",
+  "python": "3.11.16",
+  "cuda": "12.8",
+  "torch": "2.10.0+cu128",
+  "vllm": "0.19.1",
+  "transformers": "5.5.1"
+}

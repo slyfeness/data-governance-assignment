@@ -1,0 +1,2 @@
+group,kind,left_id,right_id,jaccard,minhash_candidate
+train,near,train_2483,train_6691,0.9285714285714286,True

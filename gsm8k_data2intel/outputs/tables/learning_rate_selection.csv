@@ -1,0 +1,3 @@
+config,learning_rate,val_n,val_correct,val_accuracy,selected
+LR_1e-5,1e-05,500,219,0.438,False
+LR_2e-5,2e-05,500,222,0.444,True

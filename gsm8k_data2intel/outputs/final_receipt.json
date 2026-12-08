@@ -1,0 +1,64 @@
+{
+  "mode": "full",
+  "configs": [
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "D5_10",
+    "D5_25",
+    "D5_50",
+    "D6",
+    "N_0.1",
+    "N_0.2"
+  ],
+  "evaluation_sets": {
+    "val": 500,
+    "test": 1319,
+    "platinum": 1209,
+    "gsm_plus": 2100,
+    "svamp": 1000
+  },
+  "training_runs": 30,
+  "report": "report/REPORT.md",
+  "ppt": "report/ppt_outline.md",
+  "figures": 9,
+  "primary_comparisons": [
+    {
+      "comparison": "D2 vs D4",
+      "estimate": 0.0111195350012635,
+      "ci_low": -0.0060715188273944,
+      "ci_high": 0.0288097043214556,
+      "seed_1": 0.0068233510235026,
+      "seed_2": 0.0166793025018953,
+      "seed_3": 0.0098559514783927,
+      "bootstrap_reps": 10000,
+      "status": "没有观察到可靠差异",
+      "unit": "accuracy"
+    },
+    {
+      "comparison": "N 曲线斜率",
+      "estimate": -0.0657027559278208,
+      "ci_low": -0.1403138379756566,
+      "ci_high": 0.0088898607803939,
+      "seed_1": -0.0303367064632028,
+      "seed_2": -0.0644311095392605,
+      "seed_3": -0.1023404517809993,
+      "bootstrap_reps": 10000,
+      "status": "没有观察到可靠差异",
+      "unit": "accuracy per unit increase in error fraction"
+    },
+    {
+      "comparison": "D2 vs D1",
+      "estimate": 0.1518827394490775,
+      "ci_low": 0.1306545362648471,
+      "ci_high": 0.1733636593378822,
+      "seed_1": 0.1470811220621683,
+      "seed_2": 0.1607278241091736,
+      "seed_3": 0.1478392721758908,
+      "bootstrap_reps": 10000,
+      "status": "正向",
+      "unit": "accuracy"
+    }
+  ]
+}
